@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nada</title>
+  </head>
+  <body>
+    <script>
+      var path = window.location.pathname;
+      var search = window.location.search;
+      var hash = window.location.hash;
+      var base = path.endsWith('/') ? path : path.replace(/[^/]*$/, '');
+      window.location.replace(base + '#/' + path.slice(base.length).replace(/^\/+/, '') + search + hash);
+    </script>
+  </body>
+</html>

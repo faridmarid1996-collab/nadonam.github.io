@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#ececec"/>
+  <rect x="500" y="285" width="280" height="150" rx="24" fill="#ff0033"/>
+  <path d="M622 325l82 35-82 35z" fill="#fff"/>
+  <text x="640" y="500" text-anchor="middle" fill="#606060" font-family="Arial,sans-serif" font-size="32">Nada video</text>
+</svg>
